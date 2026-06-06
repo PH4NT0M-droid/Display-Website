@@ -1,0 +1,17 @@
+{
+  "name": "restorax",
+  "version": "1.0.0",
+  "description": "Restorax Channel Manager SaaS Display Website",
+  "packageManager": "npm@10",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "npm --prefix client run build",
+    "seed": "cd server && npm run seed"
+  },
+  "private": true
+}
